@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+</head>
+
+<body>
+
+    <div style="grid-template-columns: 1fr 1fr;"
+        class="d-grid gap-0 p-0 mb-10 bg-success text-white fw-bold  padding-left-3 g-col-6">
+        <div class="p-1 gap-100 p-20">Wildlife explorer</div>
+    </div>
+
+
+
+    <!-- carrosel -->
+
+    <div id="carouselExample" class="carousel slide">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://shayan5785.github.io/wildlife-bootstrap/image1.jpg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="https://shayan5785.github.io/wildlife-bootstrap/image2.jpg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="https://shayan5785.github.io/wildlife-bootstrap/image13.jpg" class="d-block w-100" alt="...">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+
+    <h4 class="text-success p-1 text-center fw-bold p-5">Wildlife Highlights</h4>
+
+
+
+
+
+    <!-- card -->
+
+
+
+
+    <div class="container text-center">
+        <div class="row g-0">
+            <div class="col-4">
+                <div class="card" style="width: 18rem;">
+                    <img src="https://th.bing.com/th/id/OIP.ZMy9vMmJ6mRNqPkiDmKuoQAAAA?w=115&h=120&c=7&r=0&o=7&pid=1.7&rm=3"
+                        class="card-img-top" alt="...">
+                    <div class="card-body  $spacer * .25">
+                        <h3 class="text-center">Forests</h3>
+                        <p class="card-text">Home to countless speiceis of flora and fauna <br>
+                            Let's conserve them for future genrations
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+
+
+
+
+            <div class="col-4">
+                <div class="card" style="width: 18rem;">
+                    <img src="https://em-content.zobj.net/source/twitter/348/water-wave_1f30a.png" class="card-img-top"
+                        alt="...">
+                    <div class="card-body">
+                        <h3 class="text-center">Rivers and Oceans</h3>
+                        <p class="card-text">Water sustains life. <br> Protecting rivers and <br> oceans <br>
+                            help preserve biodiversity</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-4">
+                <div class="card" style="width: 18rem;">
+                    <img src="data:image/webp;base64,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"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h3 class="text-center">Wild creatures</h3>
+                        <p class="card-text">From the tineist insect to the largest mammal,<br>each speiceis plays vital
+                            role in nature </p>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+    <div class="p-5 bg-success text-center text-white">
+        <h3 class="">About us</h3>
+        <p>Wild explorer is dedicated to showcasing the beauty of our planet's ecosystems.Our mission is to spread
+            awarness and <br>encourage
+            conservation efforts to protect the natural world we all share.</p>
+    </div>
+
+
+
+
+    <h3 class="text-success text-center p-5">Get in touch</h3>
+
+
+    <!-- form -->
+
+    <div class="row mb-3 ">
+        <label for="colFormLabelSm" class="col-sm-2 col-form-label col-form-label-sm"></label>
+        <div class="col-sm-10">
+            <input type="Lettters" class="form-control " id="colFormLabelSm" placeholder="your name">
+        </div>
+    </div>
+    <div class="row mb-3">
+        <label for="colFormLabel" class="col-sm-2 col-form-label col-form-label-sm"></label>
+        <div class="col-sm-10">
+            <input type="email" class="form-control" id="colFormLabel" placeholder="Your Email">
+        </div>
+    </div>
+
+
+    <div class="mb-3 p-5">
+        <label for="exampleFormControlTextarea1" class="form-label"></label>
+        <textarea class="form-control" id="exampleFormControlTextarea1" rows="3" placeholder="your message"></textarea>
+    </div>
+    <div class="d-grid gap-2">
+        <button class="btn btn-success btn-control-sm" type="button">Send</button>
+
+    </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <p class="text-white bg-dark p-1 text-center">@2025 Wildlife Explorer.Protect nature,protect life.</p>
+
+
+    <script src="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js "></script>
+
+</body>
+
+</html>
